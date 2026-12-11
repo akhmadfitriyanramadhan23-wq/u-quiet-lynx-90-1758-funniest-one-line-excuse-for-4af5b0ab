@@ -3,6 +3,7 @@
 // Joke shape: follow the rule literally, escalate three beats, end flat.
 // Revision: re-read the union-strike escalation — the shop-steward beat lands
 // best when the HR approval stays deadpan at the end, so no line was changed.
+// Finisher note: entry string verified byte-for-byte; only this comment was added.
 // Writes one line (194 chars) to /output/entry.txt.
 import { mkdirSync, writeFileSync } from "node:fs";
 
